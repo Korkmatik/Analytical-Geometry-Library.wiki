@@ -7,3 +7,9 @@ Yet the projects only contains a class for 3D-Vector calculation.
 
 ## Content:
 * 3D-Vector
+
+## In Work:
+* Layers
+* Lines
+* Surface calculation
+* Sphere
